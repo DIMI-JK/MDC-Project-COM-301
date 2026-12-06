@@ -10,6 +10,7 @@
     "tabs"
   ],
   "host_permissions": [
+    "https://revora-api-lqr5.onrender.com/*",
     "https://www.flipkart.com/*",
     "http://127.0.0.1:5000/*"
   ],

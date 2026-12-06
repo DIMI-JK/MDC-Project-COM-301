@@ -1,5 +1,5 @@
 
-const API_URL = "http://127.0.0.1:5000";
+const API_URL = "https://revora-api-lqr5.onrender.com";
 
 const REQUEST_TIMEOUT = 360000;
 
@@ -154,8 +154,11 @@ chrome.runtime.onMessage.addListener(
                 .then(data => {
 
                     sendResponse({
-                        success: true,
-                        data
+                    success: data.status === "success" && data.model_available === true,
+                    data,
+                    error: data.model_available
+                        ? null
+                        : "REVORA model is not available on the server."
                     });
 
                 })
