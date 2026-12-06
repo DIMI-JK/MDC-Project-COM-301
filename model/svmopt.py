@@ -36,7 +36,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 DATASET_FILE = BASE_DIR / "dataset.csv"
 
-MODEL_FILE = BASE_DIR / "fake_review_svm_linguistic.joblib"
+MODEL_FILE = BASE_DIR / "fake_review_svm.joblib"
 
 ERROR_FILE = BASE_DIR / "svm_linguistic_misclassified.csv"
 
