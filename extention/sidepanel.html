@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>REVORA - Review Authenticity</title>
+
+    <link rel="stylesheet" href="sidepanel.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="logo-box">
+                <span class="logo">🛡️</span>
+            </div>
+
+            <div class="brand">
+                <h1>REVORA</h1>
+                <p>REVIEW AUTHENTICITY</p>
+            </div>
+
+        </header>
+
+
+        <!-- INTRODUCTION -->
+        <section class="intro">
+
+            <p class="eyebrow">
+                SMART REVIEW ANALYSIS
+            </p>
+
+            <h2>
+                Shop smarter.<br>
+                <span>Trust better.</span>
+            </h2>
+
+            <p class="description">
+                Analyze product reviews to uncover
+                potentially fake feedback.
+            </p>
+
+        </section>
+
+
+        <!-- ANALYSIS CARD -->
+        <section class="analysis-card">
+
+            <h3 class="card-title">
+                Product URL
+            </h3>
+
+
+            <!-- PRODUCT URL INPUT -->
+            <div class="input-wrapper">
+
+                <span class="link-icon">🔗</span>
+
+                <input
+                    type="url"
+                    id="productUrl"
+                    placeholder="Paste Flipkart product URL"
+                    autocomplete="off"
+                >
+
+            </div>
+
+
+            <!-- DETECTED PRODUCT -->
+            <div class="detected-product"
+                 id="detectedProductBox"
+                 hidden>
+
+                <p class="detected-label">
+                    DETECTED PRODUCT
+                </p>
+
+                <p id="detectedProductName">
+                    Waiting for product...
+                </p>
+
+            </div>
+
+
+            <!-- ANALYZE BUTTON -->
+            <button id="analyzeBtn">
+
+                <span class="search-icon">🔍</span>
+
+                <span id="buttonText">
+                    Analyze reviews
+                </span>
+
+            </button>
+
+
+            <p class="support-text">
+                Supports Flipkart product URLs
+            </p>
+
+
+            <!-- STATUS -->
+            <p id="resultStatus"
+               class="status-message"
+               aria-live="polite">
+
+                No reviews captured yet.
+                Open a Flipkart product page.
+
+            </p>
+
+        </section>
+
+
+        <!-- RESULTS -->
+        <section class="result-card" id="resultCard">
+
+            <div class="result-header">
+
+                <h3>Analysis Results</h3>
+
+                <span id="resultBadge"
+                      class="status-badge">
+
+                    Waiting
+
+                </span>
+
+            </div>
+
+            <div id="resultContent">
+
+                <p class="empty-message">
+                    Enter a product URL and click
+                    Analyze Reviews to begin.
+                </p>
+
+            </div>
+            
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            REVORA · REVIEW INTELLIGENCE
+
+        </footer>
+
+    </div>
+
+
+    <script src="sidepanel.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+
+{
+  "manifest_version": 3,
+  "name": "REVORA - Fake Review Detector",
+  "version": "1.0.0",
+  "description": "Analyze Flipkart product reviews using an SVM machine learning model.",
+  "permissions": [
+    "sidePanel",
+    "activeTab",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.flipkart.com/*",
+    "http://127.0.0.1:5000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open REVORA"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}
+
