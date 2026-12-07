@@ -112,7 +112,7 @@ async function detectProductLink() {
             detectedProductURL = "";
             productUrlInput.value = "";
 
-            showStatus("No active tab found", true);
+            showStatus("No active tab found", "error");
 
             return;
 
@@ -396,12 +396,10 @@ analyzeBtn.addEventListener("click", async () => {
 
         }
 
-        const productUrl = document.getElementById("productUrl").value.trim();
-
         if (!isValidFlipkartURL(productURL)) {
 
             throw new Error(
-                "Invalid Flipkart product URL. Please enter a valid product link containing /p/."
+                "Invalid Flipkart URL. Enter a Flipkart product page (/p/) or reviews page (/product-reviews/)."
             );
 
         }

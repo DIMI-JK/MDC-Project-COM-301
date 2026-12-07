@@ -1,7 +1,7 @@
 
 const API_URL = "https://revora-api-lqr5.onrender.com";
 
-const REQUEST_TIMEOUT = 360000;
+const REQUEST_TIMEOUT = 360000; // Render cold start + Playwright scrape + inference
 
 
 // Configure side panel
@@ -99,8 +99,10 @@ async function backendRequest(endpoint, options = {}) {
 
         } catch {
 
+            const preview = responseText.slice(0, 180).replace(/\\s+/g, " ");
             throw new Error(
-                "Invalid response received from Flask."
+                `Backend returned non-JSON (HTTP ${response.status}). ` +
+                (preview || "Check Render deployment and logs.")
             );
 
         }
@@ -110,7 +112,7 @@ async function backendRequest(endpoint, options = {}) {
             throw new Error(
                 data.error ||
                 data.message ||
-                `Backend error: ${response.status}`
+                `Backend error: HTTP ${response.status}`
             );
 
         }

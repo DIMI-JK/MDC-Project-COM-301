@@ -70,7 +70,8 @@ def health():
 
         "message": "REVORA backend is running",
 
-        "model_available": MODEL_FILE.is_file()
+        "model_available": MODEL_FILE.is_file(),
+        "api": {"analyze": "/analyze", "download": "/download"}
 
     })
 
@@ -237,7 +238,9 @@ def analyze():
                 "status": "error",
 
                 "error": (
-                    "No reviews were extracted from Flipkart."
+                    "No reviews were extracted from Flipkart. The page may have changed, "
+                "loaded no reviews, or shown a bot-check/CAPTCHA. Check the backend "
+                "logs and try a Flipkart product-reviews URL."
                 )
 
             }), 400
